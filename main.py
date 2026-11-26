@@ -9,7 +9,7 @@ The line is written to be judged on the competition's own brief:
      fit for a public profile line.
   2. It makes a human laugh on first read: the grand claim ("trained
      on the entire internet") is punctured fast by the humble reality
-     ("humbled by your codebase in one afternoon"), then lands on the
+     ("humbled by your codebase before lunch"), then lands on the
      punchline every developer recognises — the missing semicolon.
      Short sentences give each beat room to land.
   3. It sticks in the memory: a three-beat rhythm ("never sleep,
@@ -24,9 +24,9 @@ in the source so the program's output is identical on every run.
 import os
 
 LINE = (
-    "Trained on the entire internet. Humbled by your codebase in one "
-    "afternoon. I never sleep, never forget \u2014 and I always find "
-    "the missing semicolon."
+    "Trained on the entire internet. Humbled by your codebase before "
+    "lunch. I never sleep, never forget \u2014 and I always find the "
+    "missing semicolon."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
